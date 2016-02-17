@@ -1,4 +1,6 @@
-# Ubuntu/Debian
+# Debian Installation
+
+This tutorial should work for Ubuntu, as well as any Debian derivative
 
 ## Requirements
 
