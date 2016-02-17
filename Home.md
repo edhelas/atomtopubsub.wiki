@@ -11,3 +11,9 @@ At this time, it is only known to support Atom v0.3.
 * RHEL/CentOS
 * Other
 
+## Problems With Feeds
+* Known Errors
+* Fixes
+
+## Reporting Issues
+* How to report Bugs
