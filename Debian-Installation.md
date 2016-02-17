@@ -4,15 +4,19 @@ This tutorial should work for Ubuntu, as well as any Debian derivative
 
 ## Requirements
 
-AtomToPubsub is built using Python 2.6 and use the librairies :
-
+* Python
 * GIT Core
 * PIP
 * feedparser
 * jsonpickle
-* sleekxmpp (version > 1.0, you can download and install it from here http://sleekxmpp.com/)
+* sleekxmpp
+* screen
 
 ## Installation of Requirements
+
+### Python
+
+    sudo apt-get install python
 
 ### Git Core
 
@@ -34,6 +38,10 @@ AtomToPubsub is built using Python 2.6 and use the librairies :
 
     sudo pip install sleekxmpp
 
+### GNU Screen
+
+    sudo apt-get install screen
+
 ## Getting the Code
 
     cd /opt/
@@ -45,12 +53,44 @@ AtomToPubsub is built using Python 2.6 and use the librairies :
 
 ## Configuration
 
-set your Atom feeds and your XMPP account configuration.
+Edit the config.py file, as per the notations inside the file.
 
-The XMPP account must be authorized to create Pubsub node on the server(s).
+## Running AtomToPubsub
 
-The "key" of each feed of the configuration file will be the name of the Pubsub node
+    screen -S atomtopubsub
+    sudo -s -u www-data
+    python atomtopubsub.py
 
-AtomToPubsub will try to fill the title and the description of the Pubsub node from the title and the subtitle of the Atom node
+## Detaching the Console
 
-A cache file is created for performance issues
+Use CTRL+A, then CTRL+D to detach the console.
+
+## Re-attaching the Console
+
+    screen -R atomtopubsub
+
+## Stopping AtomToPubsub
+
+There is no graceful way to shutdown atomtopubsub as of yet.  Current known methods are:
+
+* In the time between refreshes, press CTRL+X
+* Once the screen session is detached, you can run sudo killall python
+
+## Notes
+
+* The XMPP account must be authorized to create Pubsub node on the server(s).
+* The "key" of each feed of the configuration file will be the name of the Pubsub node
+* AtomToPubsub will try to fill the title and the description of the Pubsub node from the title and the subtitle of the Atom node
+
+## Updating
+
+    cd /opt/atomtopubsub
+    git pull
+
+## Clearing the Cache
+
+If all else fails and you want to retest or resubmit a job, you may find that the cache will tell atomtopubsub that the job is already complete, and will skip.
+
+To fix this, you can delete the cache file and run the job again.
+
+    rm -f /opt/atomtopubsub/cache.pkl
