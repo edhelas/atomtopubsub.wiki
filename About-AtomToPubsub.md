@@ -2,7 +2,7 @@
 
 AtomToPubsub is written by edhelas (developer of [Movim](https://github.com/movim/movim)), to aid in pulling Atom feeds into the XMPP PubSub servers associated with the Movim project.
 
-It's a relatively simple Python script, that parses Atom feeds and push the entries on a [XMPP Pubsub Node](http://xmpp.org/extensions/xep-0060.html).
+It's a relatively simple Python script, that parses Atom feeds and push the entries to a designated [XMPP Pubsub Node](http://xmpp.org/extensions/xep-0060.html).
 
 At this time, it is only known to support Atom v0.3.
 
