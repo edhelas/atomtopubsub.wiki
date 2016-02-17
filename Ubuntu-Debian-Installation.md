@@ -1,15 +1,34 @@
-## Ubuntu/Debian
+# Ubuntu/Debian
 
-### Requirements
+## Requirements
+
 AtomToPubsub is built using Python 2.6 and use the librairies :
 
-    feedparser
-    time
-    pickle
-    sleekxmpp (version > 1.0, you can download and install it from here http://sleekxmpp.com/)
-    sys
+* GIT Core
+* PIP
+* feedparser
+* jsonpickle
+* sleekxmpp (version > 1.0, you can download and install it from here http://sleekxmpp.com/)
 
-### Configuration
+## Installation of Requirements
+
+### Git Core
+
+    apt-get install git-core
+
+### Python PIP
+
+    apt-get install python-pip
+
+### Python FeedParser
+
+    pip install feedparser
+
+### Python Pickle
+
+    pip install jsonpickle
+
+## Configuration
 
 Rename config_default.py to config.py and set your Atom feeds and your XMPP account configuration.
 
