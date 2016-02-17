@@ -8,12 +8,12 @@ At this time, it is only known to support Atom v0.3.
 
 ## Installation Instructions
 * [[Ubuntu/Debian|Debian-Installation]]
-* RHEL/CentOS
-* Other
+* RHEL/CentOS (contributions needed)
+* Other (contributions needed)
 
 ## Problems With Feeds
-* Known Errors
-* Fixes
+* Known Errors (contributions needed)
+* Fixes (contributions needed)
 
 ## Reporting Issues
-* How to report Bugs
+* How to report Bugs (incomplete)
