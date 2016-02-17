@@ -16,23 +16,36 @@ AtomToPubsub is built using Python 2.6 and use the librairies :
 
 ### Git Core
 
-    apt-get install git-core
+    sudo apt-get install git-core
 
 ### Python PIP
 
-    apt-get install python-pip
+    sudo apt-get install python-pip
 
 ### Python FeedParser
 
-    pip install feedparser
+    sudo pip install feedparser
 
 ### Python Pickle
 
-    pip install jsonpickle
+    sudo pip install jsonpickle
+
+### SleekXMPP
+
+    sudo pip install sleekxmpp
+
+## Getting the Code
+
+    cd /opt/
+    git clone https://github.com/edhelas/atomtopubsub.git
+    chmod -R 777 /opt/atomtopubsub/
+    chown -R www-data:www-data /opt/atomtopubsub/
+    cd /opt/atomtopubsub/
+    mv config_default.py config.py
 
 ## Configuration
 
-Rename config_default.py to config.py and set your Atom feeds and your XMPP account configuration.
+set your Atom feeds and your XMPP account configuration.
 
 The XMPP account must be authorized to create Pubsub node on the server(s).
 
