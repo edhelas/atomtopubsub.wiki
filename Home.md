@@ -1,1 +1,5 @@
-Welcome to the atomtopubsub wiki!
+## Installation Instructions
+* Ubuntu/Debian
+* RHEL/CentOS
+* Other
+
