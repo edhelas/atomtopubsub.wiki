@@ -10,6 +10,7 @@ This tutorial should work for Ubuntu, as well as any Debian derivative
 * feedparser
 * jsonpickle
 * sleekxmpp
+* termcolor
 * screen
 
 ## Installation of Requirements
@@ -37,6 +38,10 @@ This tutorial should work for Ubuntu, as well as any Debian derivative
 ### SleekXMPP
 
     sudo pip install sleekxmpp
+
+### TermColor
+
+    sudo pip install termcolor
 
 ### GNU Screen
 
