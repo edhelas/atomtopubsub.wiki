@@ -4,12 +4,12 @@ This tutorial should work for Ubuntu, as well as any Debian derivative
 
 ## Requirements
 
-* Python
+* Python >= 3.5
 * GIT Core
 * PIP
 * feedparser
 * jsonpickle
-* sleekxmpp
+* slixmpp
 * termcolor
 * screen
 
@@ -17,7 +17,7 @@ This tutorial should work for Ubuntu, as well as any Debian derivative
 
 ### Python
 
-    sudo apt-get install python
+    sudo apt-get install python3
 
 ### Git Core
 
@@ -25,23 +25,23 @@ This tutorial should work for Ubuntu, as well as any Debian derivative
 
 ### Python PIP
 
-    sudo apt-get install python-pip
+    sudo apt-get install python3-pip
 
 ### Python FeedParser
 
-    sudo pip install feedparser
+    sudo pip3 install feedparser
 
 ### Python Pickle
 
-    sudo pip install jsonpickle
+    sudo pip3 install jsonpickle
 
 ### SleekXMPP
 
-    sudo pip install sleekxmpp
+    sudo pip3 install slixmpp
 
 ### TermColor
 
-    sudo pip install termcolor
+    sudo pip3 install termcolor
 
 ### GNU Screen
 
@@ -50,11 +50,10 @@ This tutorial should work for Ubuntu, as well as any Debian derivative
 ## Getting the Code
 
     cd /opt/
-    git clone https://github.com/edhelas/atomtopubsub.git
-    chmod -R 777 /opt/atomtopubsub/
-    chown -R www-data:www-data /opt/atomtopubsub/
+    sudo git clone https://github.com/edhelas/atomtopubsub.git
+    sudo chown -R www-data:www-data /opt/atomtopubsub/
     cd /opt/atomtopubsub/
-    mv config_default.py config.py
+    sudo mv config_default.py config.py
 
 ## Configuration
 
