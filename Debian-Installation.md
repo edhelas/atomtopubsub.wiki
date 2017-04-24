@@ -35,7 +35,7 @@ This tutorial should work for Ubuntu, as well as any Debian derivative
 
     sudo pip3 install jsonpickle
 
-### SleekXMPP
+### Slixmpp
 
     sudo pip3 install slixmpp
 
